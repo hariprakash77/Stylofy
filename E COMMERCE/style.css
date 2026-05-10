@@ -1,0 +1,652 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.navbar-links{
+    display: flex;
+    column-gap: 20px;
+    padding: 10px;
+} 
+
+.navbar-links a{
+    text-decoration: none;
+    color: rgb(2, 2, 51);
+}
+
+.navbar-links a:hover{
+    text-decoration: underline;
+    color: mediumseagreen;
+}
+ 
+
+.toggle{
+    display: none;
+}
+
+
+
+
+.sidenavbar-link {
+    color: bisque;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.sidenavbar-link a{
+    color: rgb(194, 184, 170);
+    margin-bottom: 20px;
+}
+
+.sidenavbar-link a:hover{
+    
+    color: rgb(175, 179, 60);
+}
+
+.side-navbar{
+    background-color: rgb(2, 2, 51);
+    width: 30%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: -40%;
+    color: aliceblue;
+    transition: 1s;
+}
+
+/* Headerr */
+
+.Header{
+    display: flex;
+    justify-content: center;
+    padding:100px;
+    gap: 50px;
+}
+
+.Header-btn{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    background-color: rgb(2, 2, 51);
+    border-radius: 5px;
+    color: aliceblue;
+    border: none;
+    cursor: pointer;
+}
+
+/* Service */
+
+.service{
+    padding: 20px;
+}
+
+.servicecontainer-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.servicecontainer-2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.servicecontainer-2 div{
+    background-color: rgb(220, 228, 227);
+    padding: 10px;
+}
+
+
+/* newW arrival */
+
+.newarrival
+{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    flex-basis: 20%;
+    }
+
+.newarrival-container
+{
+    position: relative;
+    flex-basis: 20%;
+}
+
+.newarrival button{
+    padding-left:10px ;
+    padding-right:10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    position: absolute;
+    top: 75%;
+    left: 25%;
+    border-radius: 10px;
+    border: none;
+}
+
+.newarrival-container button:hover{
+    background-color: rgb(140, 139, 129);
+    cursor: pointer;
+}
+
+
+/* Trending collections */
+
+.trend-newarrival{
+     display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    }
+
+.newarrival-container-1{
+    position: relative;
+    flex-basis: 20%;
+}
+
+.trend-newarrival button{
+    padding-left:10px ;
+    padding-right:10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    position: absolute;
+    top: 75%;
+    left: 25%;
+    border-radius: 10px;
+    border: none;
+}
+
+.newarrival-container-1 button:hover{
+    background-color: rgb(140, 139, 129);
+    cursor: pointer;
+}
+
+    /* News */
+
+.news{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    flex-direction: column;
+    margin-top: 20px;
+    column-gap: 10px;
+}
+
+.news input{
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border-style: solid;
+    margin-top: 10px;
+}
+
+.news button{
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+    background-color: tomato;
+
+}
+
+.news button:hover{
+    background-color: rgb(62, 81, 218);
+}
+
+/* ./collections */
+
+.collection{
+    margin-top: 50px;
+    
+}
+
+.c-search{
+    width: 80%;
+    display: flex;
+    padding: 10px;
+    border-radius: 20px;
+    border: solid black 2px;
+    outline: none;
+    align-items: center;
+    margin-left: 8%;
+}
+
+.c-search input{
+    border: none;
+    background-color: transparent;
+    width: 100%;
+    outline: none;
+
+}
+
+.c-search input:hover:focus{
+    outline: none;
+}
+
+
+.products{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.products-boxt p{
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+
+.tshirt{
+    flex-basis: 20%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.tshirt p{
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 20px ;
+}
+
+    .pant{
+        flex-basis: 20%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        margin-top: 20px;
+    }
+
+    .pant p{
+        text-align: center;
+        margin-top: 5px;
+        margin-bottom: 20px ;
+    }
+
+    .ps{
+        flex-basis: 20%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        margin-top: 20px;
+    }
+
+    .ps p{
+        text-align: center;
+        margin-top: 5px;
+        margin-bottom: 20px ;
+    }
+
+    .products-boxt {
+  position: relative;
+  display: inline-block;
+}
+
+.products-boxt img {
+  display: block;
+}
+
+.products-boxt a {
+  position: absolute;
+  top: 65%;
+  left: 25%;
+  text-decoration: none;
+  border-bottom: none;
+}
+
+  .t-shirt-grid {
+  position: relative;
+  display: inline-block;
+}
+
+.t-shirt-grid img {
+  display: block;
+}
+
+.t-shirt-grid a {
+  position: absolute;
+  top: 65%;
+  left: 25%;
+  text-decoration: none;
+  border-bottom: none;
+}
+
+.pant-grid {
+  position: relative;
+  display: inline-block;
+}
+
+.pant-grid img {
+  display: block;
+}
+
+.pant-grid a {
+  position: absolute;
+  top: 65%;
+  left: 25%;
+  text-decoration: none;
+  border-bottom: none;
+}
+
+.ps-grid {
+  position: relative;
+  display: inline-block;
+}
+
+.ps-grid img {
+  display: block;
+}
+
+.ps-grid a {
+  position: absolute;
+  top: 65%;
+  left: 25%;
+  text-decoration: none;
+  border-bottom: none;
+}
+
+.coll-shop {
+  background-color: rgb(236, 234, 234);
+  color: black;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  
+}
+
+.coll-shop:hover {
+  background-color: #72beed;
+}
+
+
+
+/* 
+contact */
+
+.contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+}
+
+.contact-form {
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 22px;
+  color: #1a1a1a;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: rgb(46, 170, 252);
+}
+
+.contact-form textarea {
+  height: 130px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: lightslategrey;
+  color: white;
+  border: 2px solid black;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.contact-form button:hover {
+  background-color: rgb(46, 170, 252);
+}
+
+/* Backdrop */
+.backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 10;
+  align-items: center;
+  justify-content: center;
+}
+
+.backdrop.active {
+  display: flex;
+}
+
+/* Popup */
+.popup {
+  background: lightslategray;
+  padding: 40px 50px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 340px;
+  width: 90%;
+}
+
+.popup h3 {
+  color: rgb(244, 244, 244);
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.popup p {
+  color: rgb(210, 210, 210);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.popup button {
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: 2px solid black;
+  background-color: rgb(3, 55, 47);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.popup button:hover {
+  background-color: rgb(46, 170, 252);
+}
+
+/* Orders */
+
+.order-container{
+    margin-top: 40px;
+    width: 40%;
+    margin: 80px auto;
+    background-color: rgb(235, 237, 236);
+}
+
+.order-container h3{
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 20PX;
+}
+
+.order-input{
+    width: 100%;
+    padding: 20px;
+    align-items: center;
+    padding-left: 10%;
+}
+
+.order-input input, .order-input select{
+    width: 60%;
+    padding: 10px;
+    border-radius: 10px;
+    border: solid black 2px;
+    outline: none;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.order-input button{
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 10px;
+    border: solid black 2px;
+    outline: none;
+    margin-top: 20px;
+    display: block;
+    margin-bottom: 20px;
+    background-color: lightslategrey;
+
+}
+
+.order-input button:hover{
+    background-color: rgb(46, 170, 252);
+      cursor: pointer;
+}
+
+/* order popup */
+#popup{
+     
+    
+      position: fixed;
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color:rgb(229, 242, 114);
+      margin-top: 10px;
+      padding: 50px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      text-align: center;
+    
+
+}
+
+#popup button{
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 10px;
+    border: solid black 2px;
+    outline: none;
+    margin-top: 20px;
+    display: block;
+    margin-bottom: 20px;
+    background-color: rgb(12, 181, 155);
+    text-align: center;
+
+}
+
+#popup button:hover{
+    background-color: rgb(46, 170, 252);
+      cursor: pointer;
+}
+
+.backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 10;
+  align-items: center;
+  justify-content: center;
+}
+
+.backdrop.active {
+  display: flex;
+}
+
+
+
+/* 
+Footer */
+
+.footer{
+    background-color: rgb(3, 3, 25);
+    padding: 40px;
+    color: aliceblue;
+    margin-top: 20px;
+}
+/* media queries */
+
+@media screen and (max-width:700px){
+    .toggle{
+        display: block;
+    }
+
+    .navbar-links{
+        display: none;
+    }
+
+    .Header-img{
+        display: none;
+    }
+
+    .servicecontainer-1{
+        display: none;
+    }
+
+    .servicecontainer-2{
+        flex-direction:column ;
+    }
+} 
+    

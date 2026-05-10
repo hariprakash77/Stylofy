@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Stylofy</title>
+
+    <!-- google fontss -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+
+    <!-- css style -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- font awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+<!-- NavbaAr -->
+
+<body>
+    <nav class="navbar">
+        <h1>StyloFY</h1>
+
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Collections </a></p>
+            <p class="navbar-link"><a href="contact.html">Contact</a></p>
+        </div>
+
+        <div class="toggle" onclick="opensidenav()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <div class="side-navbar">
+        <p style="text-align: right" ; onclick="closesidenav()">
+
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+
+        <div class="side-navbar-links">
+            <p class="sidenavbar-link"><a href="index.html">Home</a></p>
+            <p class="sidenavbar-link"><a href="collection.html">Collections </a></p>
+            <p class="sidenavbar-link"><a href="contact.html">Contact</a></p>
+        </div>
+    </div>
+
+    <!-- collections -->
+
+    <div class="collection">
+        <form class="c-search">
+            <input type="text" id="search" placeholder="Search">
+
+        </form>
+
+        <div style="color: rgb(7, 2, 53); padding: 10px;">
+            <h2>Shirts</h2>
+        </div>
+
+        <div class="products">
+            <div class="products-boxt">
+                <img src="shirt 1.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Blue Shirt</p>
+            </div>
+
+            <div class="products-boxt">
+                <img src="shirt 2.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Denim Shirt</p>
+            </div>
+
+            <div class="products-boxt">
+                <img src="shirt 3.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Polo Shirt</p>
+            </div>
+
+            <div class="products-boxt">
+                <img src="s 4.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Baggy Shirt</p>
+            </div>
+
+            <div class="products-boxt">
+                <img src="s 5.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Crop Shirt</p>
+            </div>
+
+            <div class="products-boxt">
+                <img src="s 6.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Linen Shirt</p>
+            </div>
+
+            <div class="products-boxt">
+                <img src="s 7.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Crop Shirt</p>
+            </div>
+
+            <div class="products-boxt">
+                <img src="s 8.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Hawaiian Shirt</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="tshirts">
+
+        <div style="color: rgb(7, 2, 53); padding: 10px;">
+            <h2>T-Shirts</h2>
+        </div>
+
+        <div class="tshirt">
+
+            <div class="t-shirt-grid">
+                <img src="t 8.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Crimson T-Shirt</p>
+            </div>
+
+            <div class="t-shirt-grid">
+                <img src="t 9.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Prime Wear T-Shirt</p>
+            </div>
+
+            <div class="t-shirt-grid">
+                <img src="t 10.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Dark Pulse T-Shirt</p>
+            </div>
+
+            <div class="t-shirt-grid">
+                <img src="t 11.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Back Print T-Shirt</p>
+            </div>
+
+            <div class="t-shirt-grid">
+                <img src="t 3.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Polo T-Shirt</p>
+            </div>
+
+            <div class="t-shirt-grid">
+                <img src="t 4.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Luxe Line T-Shirt</p>
+            </div>
+
+            <div class="t-shirt-grid">
+                <img src="t 5.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>DownShoulder  T-Shirt</p>
+            </div>
+
+            <div class="t-shirt-grid">
+                <img src="t 6.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Urban Rebel T-Shirt</p>
+            </div>
+        </div>
+
+
+    </div>
+
+
+     <div class="pants">
+
+        <div style="color: rgb(7, 2, 53); padding: 10px;">
+            <h2>Pants</h2>
+        </div>
+
+        <div class="pant">
+
+            <div class="pant-grid">
+                <img src="p 8.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Black Polofit</p>
+            </div>
+
+            <div class="pant-grid">
+                <img src="p 7.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>      
+                <p>Brown Jeans</p>
+            </div>
+
+            <div class="pant-grid">
+                <img src="p 1.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Sandal Cargo</p>
+            </div>
+
+            <div class="pant-grid">
+                <img src="p 2.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>blue jeans</p>
+            </div>
+
+            <div class="pant-grid">
+                <img src="p 3.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Black Baggy Jeans</p>
+            </div>
+
+            <div class="pant-grid">
+                <img src="p 4.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Stitched Baggy</p>
+            </div>
+
+            <div class="pant-grid">
+                <img src="p 5.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Cotton Track</p>
+            </div>
+
+            <div class="pant-grid">
+                <img src="p 6.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>White Lenin</p>
+            </div>
+        </div>
+
+
+    </div>
+
+    
+     <div class="pant-shirt">
+
+        <div style="color: rgb(7, 2, 53); padding: 10px;">
+            <h2>Duo Wear</h2>
+        </div>
+
+        <div class="ps">
+
+            <div class="ps-grid">
+                <img src="ps 8.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> Blue &  Jeans blue</p>
+            </div>
+
+            <div class="ps-grid">
+                <img src="ps 7.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p> White & White</p>
+            </div>
+
+            <div class="ps-grid">
+                <img src="ps 1.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>LightGreen & White </p>
+            </div>
+
+            <div class="ps-grid">
+                <img src="ps 2.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Brown & white</p>
+            </div>
+
+            <div class="ps-grid">
+                <img src="ps 3.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Brown & white</p>
+            </div>
+
+            <div class="ps-grid">
+                <img src="ps 4.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>Blue & White</p>
+            </div>
+
+            <div class="ps-grid">
+                <img src="ps 5.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>NavyBlue & White</p>
+            </div>
+
+            <div class="ps-grid">
+                <img src="ps 6.jpg" height="250px" width="250px" alt="">
+                <a href="orders.html"><button class="coll-shop" onclick="placeOrder()">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+                <p>LightBlue & White</p>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- Footer -->
+
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h3>Stylofy</h3>
+                <p>Elevate your wardrobe with us today.</p>
+                <div class="footer-icon">
+                    <i class="fa-brands fa-instagram" style="color: floralwhite;"></i>
+                    <i class="fa-brands fa-twitter" style="color: floralwhite;"></i>
+                    <i class="fa-brands fa-facebook" style="color: floralwhite;"></i>
+                    <p>@fashionstore Stylofy.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="index.js"></script>
+    <script src="collection.js"></script>
+
+</body>
+
+</html>
